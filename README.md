@@ -1,0 +1,1 @@
+# paradoja-bartlett-parque-vehicular-gt
