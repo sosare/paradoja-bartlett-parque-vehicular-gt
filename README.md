@@ -105,7 +105,8 @@ Nota: Se omiten en la tabla anterior las categorías menos representativas, raz�
 │   ├── 02_proyeccion_exponencial_vs_logistica.png
 │   ├── 03_crossover_motocicletas_4ruedas.png
 │   ├── 04_variacion_cohortes_post2018.png
-│   └── 05_mapa_clustering_presion_vial.png
+│   ├── 05_mapa_clustering_presion_vial.png
+│   └── 06_paradoja_del_envejecimiento
 └── README.md
 ```
 
